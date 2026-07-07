@@ -1,0 +1,54 @@
+# --- Build / saída do compilador ---
+bin/
+obj/
+out/
+build/
+
+# --- Arquivos de configuração com segredos (NÃO comitar) ---
+# O appsettings.json fica no repositório (com campos vazios) para servir
+# de base. Quem for rodar localmente usa appsettings.Development.json
+# ou User Secrets; em produção, variáveis de ambiente.
+appsettings.Development.json
+appsettings.*.local.json
+appsettings.Production.json
+secrets.json
+
+# --- .NET / Visual Studio ---
+*.user
+*.suo
+*.userprefs
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- NuGet ---
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+*.lock.json
+
+# --- Resultados de teste / cobertura ---
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# --- Logs e arquivos temporários ---
+*.log
+logs/
+*.tmp
+*.bak
+*.cache
+*.pid
+
+# --- Sistema operacional ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- User Secrets (chave por usuário) ---
+[Ss]ecrets/
+secrets/

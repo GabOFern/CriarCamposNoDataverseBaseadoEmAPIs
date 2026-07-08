@@ -12,6 +12,7 @@ appsettings.Development.json
 appsettings.*.local.json
 appsettings.Production.json
 secrets.json
+appsettings.json
 
 # --- .NET / Visual Studio ---
 *.user

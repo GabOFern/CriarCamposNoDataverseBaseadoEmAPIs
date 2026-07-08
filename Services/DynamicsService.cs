@@ -7,6 +7,7 @@ using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Messages;
 using Microsoft.Xrm.Sdk.Metadata;
 using Newtonsoft.Json.Linq;
+using Newtonsoft.Json;
 
 namespace CriarCamposBaseadoEmRetornoDeAPIDynamics.Services;
 
